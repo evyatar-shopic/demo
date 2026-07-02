@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "work-routines": {
+      "source": { "source": "github", "repo": "<you>/work-routines" }
+    }
+  },
+  "enabledPlugins": {
+    "work-routines@work-routines": true
+  }
+}
