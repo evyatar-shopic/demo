@@ -1,7 +1,7 @@
 {
   "extraKnownMarketplaces": {
     "work-routines": {
-      "source": { "source": "github", "repo": "<you>/work-routines" }
+      "source": { "source": "github", "repo": "evyatar-shopic/work-routines" }
     }
   },
   "enabledPlugins": {
